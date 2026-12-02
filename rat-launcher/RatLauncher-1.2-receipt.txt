@@ -1,0 +1,15 @@
+APK build receipt — verified by verify-apk.sh
+file:        RatLauncher-1.2.apk
+path:        /home/hatch/workspace/rat-launcher/dist/RatLauncher-1.2.apk
+verified:    Tue Dec 01, 2026, 10:24 PM UTC
+size:        58316 bytes
+sha256:      f932d896454394238aaa51f672b13ed19af4483a08f72bc196ea28d2a67f1807
+package:     com.purplerat.launcher
+label:       Rat Launcher
+version:     versionCode 3 / versionName 1.2 (minSdk 24, targetSdk 30)
+signer cert: SHA-256 0277de288c0c2f9204dbeb43a0c4ccbac9d1baf11525eeb19e83f635890b3856
+signature:   apksigner verify yes
+classes.dex: yes
+permissions: android.permission.QUERY_ALL_PACKAGES, android.permission.BIND_APPWIDGET, android.permission.EXPAND_STATUS_BAR
+             INTERNET count: 0
+verdict:     PASS

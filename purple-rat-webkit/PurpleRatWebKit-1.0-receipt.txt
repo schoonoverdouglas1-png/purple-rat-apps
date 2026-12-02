@@ -1,0 +1,15 @@
+APK build receipt — verified by verify-apk.sh
+file:        PurpleRatWebKit-1.0.apk
+path:        /home/hatch/workspace/purple-rat-webkit/dist/PurpleRatWebKit-1.0.apk
+verified:    Wed Dec 02, 2026, 07:45 PM UTC
+size:        16751 bytes
+sha256:      373a1a97a8a6669755c040023b9203efce34dd8aac931ac8234937e43dfec144
+package:     com.purplerat.webkit
+label:       
+version:     versionCode 5 / versionName 1.0 (minSdk 24, targetSdk 30)
+signer cert: SHA-256 732db81c144100cc203206583c1d57cae6334094473475022580a17ad5eab09e
+signature:   apksigner verify yes
+classes.dex: yes
+permissions: android.permission.INTERNET
+             INTERNET count: 1
+verdict:     PASS

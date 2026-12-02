@@ -1,0 +1,15 @@
+APK build receipt — verified by verify-apk.sh
+file:        PurpleRatThemeForNova-1.0.apk
+path:        /home/hatch/workspace/purple-rat-nova-theme/dist/PurpleRatThemeForNova-1.0.apk
+verified:    Tue Dec 01, 2026, 06:59 PM UTC
+size:        309365 bytes
+sha256:      288c88a27c3359e37015cd53b47afe15614c547578707283a1727eef96d4a20c
+package:     com.purplerat.novatheme
+label:       Purple Rat Theme for Nova
+version:     versionCode 1 / versionName 1.0 (minSdk 24, targetSdk 30)
+signer cert: SHA-256 895d81f8a654be21adfbb3380e331852e8a25c2e610a4a3879d52d299bb77d17
+signature:   apksigner verify yes
+classes.dex: yes
+permissions: 
+             INTERNET count: 0
+verdict:     PASS

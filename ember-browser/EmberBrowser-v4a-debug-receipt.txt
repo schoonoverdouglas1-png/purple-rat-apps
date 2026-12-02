@@ -1,0 +1,15 @@
+APK build receipt — verified by verify-apk.sh
+file:        EmberBrowser-v4a-debug.apk
+path:        /home/hatch/workspace/ember-browser/dist/EmberBrowser-v4a-debug.apk
+verified:    Tue Dec 01, 2026, 03:27 AM UTC
+size:        53615 bytes
+sha256:      13516b03630de96a136f047cda2b1df57f453fbe5f25d06f20bd04fd34567bee
+package:     com.ember.browser
+label:       
+version:     versionCode 6 / versionName 4.0A (minSdk 24, targetSdk 30)
+signer cert: SHA-256 6d1ec3688330d7245fc83c8f155ebd7acb4141f38e5691d2c51066018369c515
+signature:   apksigner verify yes
+classes.dex: yes
+permissions: android.permission.INTERNET, android.permission.ACCESS_FINE_LOCATION, android.permission.RECORD_AUDIO, android.permission.MODIFY_AUDIO_SETTINGS
+             INTERNET count: 1
+verdict:     PASS

@@ -1,0 +1,15 @@
+APK build receipt — verified by verify-apk.sh
+file:        RatLauncher-1.4.apk
+path:        /home/hatch/workspace/rat-launcher/dist/RatLauncher-1.4.apk
+verified:    Tue Dec 01, 2026, 11:10 PM UTC
+size:        62412 bytes
+sha256:      3c8e952db90a079d30fb6d2a9ffc3bc9127a378634502b45c60e7cb95b38a1ba
+package:     com.purplerat.launcher
+label:       Rat Launcher
+version:     versionCode 5 / versionName 1.4 (minSdk 24, targetSdk 30)
+signer cert: SHA-256 0277de288c0c2f9204dbeb43a0c4ccbac9d1baf11525eeb19e83f635890b3856
+signature:   apksigner verify yes
+classes.dex: yes
+permissions: android.permission.QUERY_ALL_PACKAGES, android.permission.BIND_APPWIDGET, android.permission.EXPAND_STATUS_BAR
+             INTERNET count: 0
+verdict:     PASS

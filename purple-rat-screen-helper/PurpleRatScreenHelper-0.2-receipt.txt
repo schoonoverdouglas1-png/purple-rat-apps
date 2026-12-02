@@ -1,0 +1,15 @@
+APK build receipt — verified by verify-apk.sh
+file:        PurpleRatScreenHelper-0.2.apk
+path:        /home/hatch/workspace/purple-rat-screen-helper/PurpleRatScreenHelper-0.2.apk
+verified:    Sun Nov 29, 2026, 06:59 AM UTC
+size:        25089 bytes
+sha256:      f9249a597159c82741a8d0c7a7869743a3e97dec03b5f6c887526a83748b7642
+package:     com.purplerat.screenhelper
+label:       Purple Rat Screen Helper
+version:     versionCode 2 / versionName 0.2 (minSdk 29, targetSdk 30)
+signer cert: SHA-256 ed4e81dd939c64b0af6916523cecbf61725c69755328768d148e48e88c32fa68
+signature:   apksigner verify yes
+classes.dex: yes
+permissions: 
+             INTERNET count: 0
+verdict:     PASS

@@ -1,0 +1,15 @@
+APK build receipt — verified by verify-apk.sh
+file:        PurpleRatKeyboard-1.5D.apk
+path:        /home/hatch/workspace/purple-rat-keyboard/PurpleRatKeyboard-1.5D.apk
+verified:    Wed Dec 02, 2026, 12:38 AM CST
+size:        41726 bytes
+sha256:      b199feee89aa6d400b3c3f5aa746d32dc18d186b9b73a1f348ff598dee4c7656
+package:     com.purplerat.keyboard
+label:       Purple Rat Keyboard
+version:     versionCode 10 / versionName 1.5D (minSdk 14, targetSdk 30)
+signer cert: SHA-256 ed4e81dd939c64b0af6916523cecbf61725c69755328768d148e48e88c32fa68
+signature:   apksigner verify yes
+classes.dex: yes
+permissions: android.permission.RECORD_AUDIO, android.permission.VIBRATE
+             INTERNET count: 0
+verdict:     PASS

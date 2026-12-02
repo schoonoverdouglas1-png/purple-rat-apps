@@ -1,0 +1,15 @@
+APK build receipt — verified by verify-apk.sh
+file:        PurpleRatVoiceExtension-0.1.apk
+path:        /home/hatch/workspace/purple-rat-keyboard/voiceext/PurpleRatVoiceExtension-0.1.apk
+verified:    Sun Nov 29, 2026, 06:41 AM UTC
+size:        21183 bytes
+sha256:      bc2d07e40feccf0e0bf30088d87f636bc09d719427f771204f0a2fe7473d0ea2
+package:     com.purplerat.keyboard.voiceext
+label:       Purple Rat Voice
+version:     versionCode 1 / versionName 0.1 (minSdk 21, targetSdk 30)
+signer cert: SHA-256 ed4e81dd939c64b0af6916523cecbf61725c69755328768d148e48e88c32fa68
+signature:   apksigner verify yes
+classes.dex: yes
+permissions: android.permission.RECORD_AUDIO
+             INTERNET count: 0
+verdict:     PASS
